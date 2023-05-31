@@ -60,6 +60,7 @@ async function main() {
         .option('--private-key <private-key>')
         .option('--gas-price <gas-price>')
         .option('--nonce <nonce>')
+        .option('--erc20-bridge <erc20-bridge>')
         .action(async (cmd) => {
             const deployWallet = cmd.privateKey
                 ? new Wallet(cmd.privateKey, provider)
@@ -82,7 +83,9 @@ async function main() {
             });
 
             const zkSync = deployer.zkSyncContract(deployWallet);
-            const erc20Bridge = deployer.defaultERC20Bridge(deployWallet);
+            const erc20Bridge = cmd.erc20Bridge
+                ? deployer.defaultERC20Bridge(deployWallet).attach(cmd.erc20Bridge)
+                : deployer.defaultERC20Bridge(deployWallet);
 
             const priorityTxMaxGasLimit = getNumberFromEnv('CONTRACTS_PRIORITY_TX_MAX_GAS_LIMIT');
             const governorAddress = await zkSync.getGovernor();
@@ -168,7 +171,7 @@ async function main() {
             ];
 
             const txs = await Promise.all(independentInitialization);
-            const receipts = await Promise.all(txs.map((tx) => tx.wait()));
+            const receipts = await Promise.all(txs.map((tx) => tx.wait(2)));
 
             console.log(`ERC20 bridge initialized, gasUsed: ${receipts[1].gasUsed.toString()}`);
             console.log(`CONTRACTS_L2_ERC20_BRIDGE_ADDR=${await erc20Bridge.l2Bridge()}`);
