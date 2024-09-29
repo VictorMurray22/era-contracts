@@ -25,36 +25,38 @@ import {IL1Nullifier} from "contracts/bridge/interfaces/IL1Nullifier.sol";
 import {IL1AssetRouter} from "contracts/bridge/asset-router/IL1AssetRouter.sol";
 import {IBridgehub} from "contracts/bridgehub/IBridgehub.sol";
 
-import {L2Utils} from "../unit/utils/L2Utils.sol";
-import {SystemContractsArgs} from "../unit/utils/L2Utils.sol";
+import {L2Utils, SystemContractsArgs} from "./L2Utils.sol";
 
-import {L2ContractDeployer} from "./_SharedL2ContractDeployer.t.sol";
+import {SharedL2ContractL2DeployerUtils} from "./_SharedL2ContractL2DeployerUtils.sol";
 import {IChainTypeManager} from "contracts/state-transition/IChainTypeManager.sol";
 import {IZKChain} from "contracts/state-transition/chain-interfaces/IZKChain.sol";
 
 import {DeployUtils} from "deploy-scripts/DeployUtils.s.sol";
-import {L2GatewayTestsAbstract} from "../../l1/integration/L2GatewayTestsAbstract.t.sol";
-import {L2ContractDummyDeployer} from "../../l1/integration/_SharedL2ContractDummyDeployer.sol";
+import {SharedL2ContractL1DeployerUtils} from "../../l1/integration/l2-dummy-tests/_SharedL2ContractL1DeployerUtils.sol";
+import {L2GatewayTestAbstract} from "../../l1/integration/l2-dummy-tests/L2GatewayTestAbstract.t.sol";
+import {SharedL2ContractDeployer} from "../../l1/integration/l2-dummy-tests/_SharedL2ContractDeployer.sol";
 
-contract L2GatewayTests is Test, L2GatewayTestsAbstract, L2ContractDeployer {
+contract L2GatewayTests is Test, L2GatewayTestAbstract, SharedL2ContractL2DeployerUtils {
     // We need to emulate a L1->L2 transaction from the L1 bridge to L2 counterpart.
     // It is a bit easier to use EOA and it is sufficient for the tests.
-    function test() internal virtual override(DeployUtils, L2ContractDeployer) {}
+    function test() internal virtual override(DeployUtils, SharedL2ContractL2DeployerUtils) {}
 
     function initSystemContracts(
         SystemContractsArgs memory _args
-    ) internal override(L2GatewayTestsAbstract, L2ContractDeployer) {
+    ) internal override(SharedL2ContractDeployer, SharedL2ContractL2DeployerUtils) {
         super.initSystemContracts(_args);
     }
 
     function deployViaCreate2(
         bytes memory creationCode,
         bytes memory constructorArgs
-    ) internal override(DeployUtils, L2ContractDeployer) returns (address) {
+    ) internal override(DeployUtils, SharedL2ContractL2DeployerUtils) returns (address) {
         return super.deployViaCreate2(creationCode, constructorArgs);
     }
 
-    function deployL2Contracts(uint256 _l1ChainId) public override(L2GatewayTestsAbstract, L2ContractDummyDeployer) {
+    function deployL2Contracts(
+        uint256 _l1ChainId
+    ) public override(SharedL2ContractL1DeployerUtils, SharedL2ContractDeployer) {
         super.deployL2Contracts(_l1ChainId);
     }
 }
