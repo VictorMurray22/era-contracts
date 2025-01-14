@@ -374,11 +374,7 @@
       "contractName": "RollupDAManager",
       "contractAddress": "0x79c9b9a7e817aba476fafcbc4991ad26f9701f06",
       "function": "updateDAPair(address,address,bool)",
-      "arguments": [
-        "0x6351Df4EA6cD2b57227dd8342C5C3c4c1332a716",
-        "0xfa96A3Da88f201433911bEFf3Ecc434CB1222731",
-        "true"
-      ],
+      "arguments": ["0x6351Df4EA6cD2b57227dd8342C5C3c4c1332a716", "0xfa96A3Da88f201433911bEFf3Ecc434CB1222731", "true"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0x79c9b9a7e817aba476fafcbc4991ad26f9701f06",
@@ -397,10 +393,7 @@
       "contractName": "ValidatorTimelock",
       "contractAddress": "0x7aec98a68cdff415b08303d0a4f9b1f3a131de22",
       "function": null,
-      "arguments": [
-        "0x7921F9F70B754A014922Aca94947e23F1A424164",
-        "0"
-      ],
+      "arguments": ["0x7921F9F70B754A014922Aca94947e23F1A424164", "0"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0x4e59b44847b379578588920ca78fbf26c0b4956c",
@@ -419,11 +412,7 @@
       "contractName": "Bridgehub",
       "contractAddress": "0xdc4f9423b6dbd85f18303f1652b3a56f53bd8237",
       "function": null,
-      "arguments": [
-        "11155111",
-        "0x699a1cd1FcD3213E20dE15D2236A67D9084Bf89e",
-        "100"
-      ],
+      "arguments": ["11155111", "0x699a1cd1FcD3213E20dE15D2236A67D9084Bf89e", "100"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0x4e59b44847b379578588920ca78fbf26c0b4956c",
@@ -442,9 +431,7 @@
       "contractName": "MessageRoot",
       "contractAddress": "0x153a8e2a42d88a9c88bd45ea583dc8cbb25afae6",
       "function": null,
-      "arguments": [
-        "0x236D1c3Ff32Bd0Ca26b72Af287E895627c0478cE"
-      ],
+      "arguments": ["0x236D1c3Ff32Bd0Ca26b72Af287E895627c0478cE"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0x4e59b44847b379578588920ca78fbf26c0b4956c",
@@ -486,11 +473,7 @@
       "contractName": "L1Nullifier",
       "contractAddress": "0x384f52b074bd233d644aa76c66feb9b1e2b9603e",
       "function": null,
-      "arguments": [
-        "0x236D1c3Ff32Bd0Ca26b72Af287E895627c0478cE",
-        "270",
-        "0x6d6e010A2680E2E5a3b097ce411528b36d880EF6"
-      ],
+      "arguments": ["0x236D1c3Ff32Bd0Ca26b72Af287E895627c0478cE", "270", "0x6d6e010A2680E2E5a3b097ce411528b36d880EF6"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0x4e59b44847b379578588920ca78fbf26c0b4956c",
@@ -732,10 +715,7 @@
       "contractName": "CTMDeploymentTracker",
       "contractAddress": "0xd155b587015086e91a97ae1fdd990890e36ab876",
       "function": null,
-      "arguments": [
-        "0x236D1c3Ff32Bd0Ca26b72Af287E895627c0478cE",
-        "0x254829dC4030c280dC1267FdB7d183D2236736a1"
-      ],
+      "arguments": ["0x236D1c3Ff32Bd0Ca26b72Af287E895627c0478cE", "0x254829dC4030c280dC1267FdB7d183D2236736a1"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0x4e59b44847b379578588920ca78fbf26c0b4956c",
@@ -777,9 +757,7 @@
       "contractName": "ExecutorFacet",
       "contractAddress": "0xcde2b50b26ba6a77f68a5ce93f17331d1a379ec3",
       "function": null,
-      "arguments": [
-        "11155111"
-      ],
+      "arguments": ["11155111"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0x4e59b44847b379578588920ca78fbf26c0b4956c",
@@ -798,10 +776,7 @@
       "contractName": "AdminFacet",
       "contractAddress": "0xbc4b3dcedbe93cd816b885e6ab41cb01f9100182",
       "function": null,
-      "arguments": [
-        "11155111",
-        "0x79c9b9a7E817ABA476FAFCbC4991ad26F9701f06"
-      ],
+      "arguments": ["11155111", "0x79c9b9a7E817ABA476FAFCbC4991ad26F9701f06"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0x4e59b44847b379578588920ca78fbf26c0b4956c",
@@ -820,10 +795,7 @@
       "contractName": "MailboxFacet",
       "contractAddress": "0xd7c903b713d379136531e72cd4217b9d0304aaca",
       "function": null,
-      "arguments": [
-        "270",
-        "11155111"
-      ],
+      "arguments": ["270", "11155111"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0x4e59b44847b379578588920ca78fbf26c0b4956c",
@@ -880,9 +852,7 @@
       "contractName": "ChainTypeManager",
       "contractAddress": "0x9d9d3b57f211bfb211e9c9d777c4c7236c6e7cbc",
       "function": null,
-      "arguments": [
-        "0x236D1c3Ff32Bd0Ca26b72Af287E895627c0478cE"
-      ],
+      "arguments": ["0x236D1c3Ff32Bd0Ca26b72Af287E895627c0478cE"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0x4e59b44847b379578588920ca78fbf26c0b4956c",
@@ -901,9 +871,7 @@
       "contractName": "ValidatorTimelock",
       "contractAddress": "0x7aec98a68cdff415b08303d0a4f9b1f3a131de22",
       "function": "setChainTypeManager(address)",
-      "arguments": [
-        "0x8b448ac7cd0f18F3d8464E2645575772a26A3b6b"
-      ],
+      "arguments": ["0x8b448ac7cd0f18F3d8464E2645575772a26A3b6b"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0x7aec98a68cdff415b08303d0a4f9b1f3a131de22",
@@ -922,9 +890,7 @@
       "contractName": "TransitionaryOwner",
       "contractAddress": "0xf82b42a4fccbaba450e0c9ff431010c1ee8992a3",
       "function": null,
-      "arguments": [
-        "0x699a1cd1FcD3213E20dE15D2236A67D9084Bf89e"
-      ],
+      "arguments": ["0x699a1cd1FcD3213E20dE15D2236A67D9084Bf89e"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0x4e59b44847b379578588920ca78fbf26c0b4956c",
@@ -943,10 +909,7 @@
       "contractName": "L2WrappedBaseTokenStore",
       "contractAddress": "0x701c5a6e17776dd8d06a366b9258f206c301ca5a",
       "function": null,
-      "arguments": [
-        "0x699a1cd1FcD3213E20dE15D2236A67D9084Bf89e",
-        "0xa6ED12b87D2e6Ea039d27e1FFbDC24915FFd3042"
-      ],
+      "arguments": ["0x699a1cd1FcD3213E20dE15D2236A67D9084Bf89e", "0xa6ED12b87D2e6Ea039d27e1FFbDC24915FFd3042"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0x4e59b44847b379578588920ca78fbf26c0b4956c",
@@ -989,9 +952,7 @@
       "contractName": "ValidatorTimelock",
       "contractAddress": "0x7aec98a68cdff415b08303d0a4f9b1f3a131de22",
       "function": "transferOwnership(address)",
-      "arguments": [
-        "0xF82b42a4FCcbAbA450e0C9FF431010c1ee8992A3"
-      ],
+      "arguments": ["0xF82b42a4FCcbAbA450e0C9FF431010c1ee8992A3"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0x7aec98a68cdff415b08303d0a4f9b1f3a131de22",
@@ -1010,9 +971,7 @@
       "contractName": "TransitionaryOwner",
       "contractAddress": "0xf82b42a4fccbaba450e0c9ff431010c1ee8992a3",
       "function": "claimOwnershipAndGiveToGovernance(address)",
-      "arguments": [
-        "0x7aec98A68CdFF415B08303d0A4f9b1f3a131De22"
-      ],
+      "arguments": ["0x7aec98A68CdFF415B08303d0A4f9b1f3a131De22"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0xf82b42a4fccbaba450e0c9ff431010c1ee8992a3",
@@ -1050,9 +1009,7 @@
       "contractName": "TransitionaryOwner",
       "contractAddress": "0xf82b42a4fccbaba450e0c9ff431010c1ee8992a3",
       "function": "claimOwnershipAndGiveToGovernance(address)",
-      "arguments": [
-        "0x254829dC4030c280dC1267FdB7d183D2236736a1"
-      ],
+      "arguments": ["0x254829dC4030c280dC1267FdB7d183D2236736a1"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0xf82b42a4fccbaba450e0c9ff431010c1ee8992a3",
@@ -1090,9 +1047,7 @@
       "contractName": "TransitionaryOwner",
       "contractAddress": "0xf82b42a4fccbaba450e0c9ff431010c1ee8992a3",
       "function": "claimOwnershipAndGiveToGovernance(address)",
-      "arguments": [
-        "0x358231eB34F2d05aef85fd37f73e582b7295D2A5"
-      ],
+      "arguments": ["0x358231eB34F2d05aef85fd37f73e582b7295D2A5"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0xf82b42a4fccbaba450e0c9ff431010c1ee8992a3",
@@ -1111,9 +1066,7 @@
       "contractName": "RollupDAManager",
       "contractAddress": "0x79c9b9a7e817aba476fafcbc4991ad26f9701f06",
       "function": "transferOwnership(address)",
-      "arguments": [
-        "0xF82b42a4FCcbAbA450e0C9FF431010c1ee8992A3"
-      ],
+      "arguments": ["0xF82b42a4FCcbAbA450e0C9FF431010c1ee8992A3"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0x79c9b9a7e817aba476fafcbc4991ad26f9701f06",
@@ -1132,9 +1085,7 @@
       "contractName": "TransitionaryOwner",
       "contractAddress": "0xf82b42a4fccbaba450e0c9ff431010c1ee8992a3",
       "function": "claimOwnershipAndGiveToGovernance(address)",
-      "arguments": [
-        "0x79c9b9a7E817ABA476FAFCbC4991ad26F9701f06"
-      ],
+      "arguments": ["0x79c9b9a7E817ABA476FAFCbC4991ad26F9701f06"],
       "transaction": {
         "from": "0x7921f9f70b754a014922aca94947e23f1a424164",
         "to": "0xf82b42a4fccbaba450e0c9ff431010c1ee8992a3",
@@ -2151,9 +2102,7 @@
       "logs": [
         {
           "address": "0xdc4f9423b6dbd85f18303f1652b3a56f53bd8237",
-          "topics": [
-            "0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"
-          ],
+          "topics": ["0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"],
           "data": "0x00000000000000000000000000000000000000000000000000000000000000ff",
           "blockHash": "0x17509cb41fbfb8a2be42bba16a0bf86ab3c43bff2a89541d02c01d349bea0a39",
           "blockNumber": "0x722bed",
@@ -2211,9 +2160,7 @@
         },
         {
           "address": "0x153a8e2a42d88a9c88bd45ea583dc8cbb25afae6",
-          "topics": [
-            "0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"
-          ],
+          "topics": ["0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"],
           "data": "0x00000000000000000000000000000000000000000000000000000000000000ff",
           "blockHash": "0x03a72010aecbe9c2d652e2b320a7490c37d7d5cdd87a2e33ab947de40d272433",
           "blockNumber": "0x722bee",
@@ -2270,9 +2217,7 @@
         },
         {
           "address": "0xdbb1cfffce359f626bc23fe7fe6fc43492325cfc",
-          "topics": [
-            "0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"
-          ],
+          "topics": ["0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"],
           "data": "0x0000000000000000000000000000000000000000000000000000000000000001",
           "blockHash": "0x5f9f0363c43a61e34f38ad1b9a8f2b4b5c228c4a3adee134bd04affeb86b814c",
           "blockNumber": "0x722bef",
@@ -2283,9 +2228,7 @@
         },
         {
           "address": "0xdbb1cfffce359f626bc23fe7fe6fc43492325cfc",
-          "topics": [
-            "0x7e644d79422f17c01e4894b5f4f588d331ebfa28653d42ae832dc59e38c9798f"
-          ],
+          "topics": ["0x7e644d79422f17c01e4894b5f4f588d331ebfa28653d42ae832dc59e38c9798f"],
           "data": "0x0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cb7f8e556ef02771ea32f54e767d6f9742ed31c2",
           "blockHash": "0x5f9f0363c43a61e34f38ad1b9a8f2b4b5c228c4a3adee134bd04affeb86b814c",
           "blockNumber": "0x722bef",
@@ -2313,9 +2256,7 @@
       "logs": [
         {
           "address": "0x384f52b074bd233d644aa76c66feb9b1e2b9603e",
-          "topics": [
-            "0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"
-          ],
+          "topics": ["0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"],
           "data": "0x00000000000000000000000000000000000000000000000000000000000000ff",
           "blockHash": "0x18dd2818c0cd4a0ecafdf48db1a11bc4329924d363543665c10aee81d9fdaabd",
           "blockNumber": "0x722bf0",
@@ -2343,9 +2284,7 @@
       "logs": [
         {
           "address": "0x8104665db866397c98e1089cf116a3f6e0587d83",
-          "topics": [
-            "0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"
-          ],
+          "topics": ["0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"],
           "data": "0x00000000000000000000000000000000000000000000000000000000000000ff",
           "blockHash": "0x8b0568097d769e80eb525efe6f62978dd38cd92c744b33b95dcd7f6855b10f03",
           "blockNumber": "0x722bf2",
@@ -2402,9 +2341,7 @@
         },
         {
           "address": "0x254829dc4030c280dc1267fdb7d183d2236736a1",
-          "topics": [
-            "0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"
-          ],
+          "topics": ["0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"],
           "data": "0x0000000000000000000000000000000000000000000000000000000000000001",
           "blockHash": "0x0cd5873d6b83f66462132b03c2226506c362339780cfed5d77097216ed2d150e",
           "blockNumber": "0x722bf3",
@@ -2415,9 +2352,7 @@
         },
         {
           "address": "0x254829dc4030c280dc1267fdb7d183d2236736a1",
-          "topics": [
-            "0x7e644d79422f17c01e4894b5f4f588d331ebfa28653d42ae832dc59e38c9798f"
-          ],
+          "topics": ["0x7e644d79422f17c01e4894b5f4f588d331ebfa28653d42ae832dc59e38c9798f"],
           "data": "0x0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cb7f8e556ef02771ea32f54e767d6f9742ed31c2",
           "blockHash": "0x0cd5873d6b83f66462132b03c2226506c362339780cfed5d77097216ed2d150e",
           "blockNumber": "0x722bf3",
@@ -2461,9 +2396,7 @@
       "logs": [
         {
           "address": "0xd70e240b86ca2e32088e1571f3d8de2d369fb600",
-          "topics": [
-            "0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"
-          ],
+          "topics": ["0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"],
           "data": "0x00000000000000000000000000000000000000000000000000000000000000ff",
           "blockHash": "0xcbcf3071a2f81a1e5aedea02d2319fb394e5ddf91d03ebca451b741fb2effc22",
           "blockNumber": "0x722bf5",
@@ -2538,9 +2471,7 @@
       "logs": [
         {
           "address": "0xc534f72a9d1ab19383b42b312d0675ac04153df3",
-          "topics": [
-            "0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"
-          ],
+          "topics": ["0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"],
           "data": "0x00000000000000000000000000000000000000000000000000000000000000ff",
           "blockHash": "0xe875e6772e8d4f7feda429aeb6bca010aee20b26d71476fcde7f081d5ed02b30",
           "blockNumber": "0x722bf7",
@@ -2597,9 +2528,7 @@
         },
         {
           "address": "0x615b8fd3d830df15ee3a85c14e39cf2355b693db",
-          "topics": [
-            "0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"
-          ],
+          "topics": ["0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"],
           "data": "0x0000000000000000000000000000000000000000000000000000000000000001",
           "blockHash": "0x2b926baa65605cd03caf8051785440a5a974a7a564c7f39d32ee5cff3b407d8c",
           "blockNumber": "0x722bf8",
@@ -2610,9 +2539,7 @@
         },
         {
           "address": "0x615b8fd3d830df15ee3a85c14e39cf2355b693db",
-          "topics": [
-            "0x7e644d79422f17c01e4894b5f4f588d331ebfa28653d42ae832dc59e38c9798f"
-          ],
+          "topics": ["0x7e644d79422f17c01e4894b5f4f588d331ebfa28653d42ae832dc59e38c9798f"],
           "data": "0x0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cb7f8e556ef02771ea32f54e767d6f9742ed31c2",
           "blockHash": "0x2b926baa65605cd03caf8051785440a5a974a7a564c7f39d32ee5cff3b407d8c",
           "blockNumber": "0x722bf8",
@@ -2735,9 +2662,7 @@
       "logs": [
         {
           "address": "0xd155b587015086e91a97ae1fdd990890e36ab876",
-          "topics": [
-            "0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"
-          ],
+          "topics": ["0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"],
           "data": "0x00000000000000000000000000000000000000000000000000000000000000ff",
           "blockHash": "0xd221cabfbeccf2e0a09ac5c199c0f9ce04e0cd1902d4aff7923ad375c2b7c519",
           "blockNumber": "0x722bfc",
@@ -2794,9 +2719,7 @@
         },
         {
           "address": "0x358231eb34f2d05aef85fd37f73e582b7295d2a5",
-          "topics": [
-            "0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"
-          ],
+          "topics": ["0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"],
           "data": "0x0000000000000000000000000000000000000000000000000000000000000001",
           "blockHash": "0xf0c8e12be683ab533eafa174c04eebed4655ee65ce7bf3e9aa89e96437054904",
           "blockNumber": "0x722bfd",
@@ -2807,9 +2730,7 @@
         },
         {
           "address": "0x358231eb34f2d05aef85fd37f73e582b7295d2a5",
-          "topics": [
-            "0x7e644d79422f17c01e4894b5f4f588d331ebfa28653d42ae832dc59e38c9798f"
-          ],
+          "topics": ["0x7e644d79422f17c01e4894b5f4f588d331ebfa28653d42ae832dc59e38c9798f"],
           "data": "0x0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cb7f8e556ef02771ea32f54e767d6f9742ed31c2",
           "blockHash": "0xf0c8e12be683ab533eafa174c04eebed4655ee65ce7bf3e9aa89e96437054904",
           "blockNumber": "0x722bfd",
@@ -2917,9 +2838,7 @@
       "logs": [
         {
           "address": "0x9d9d3b57f211bfb211e9c9d777c4c7236c6e7cbc",
-          "topics": [
-            "0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"
-          ],
+          "topics": ["0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498"],
           "data": "0x00000000000000000000000000000000000000000000000000000000000000ff",
           "blockHash": "0xb4236d6bd7ca46d52f2bb13c1baf3a9960859338cb665481603827dc83637849",
           "blockNumber": "0x722c03",
