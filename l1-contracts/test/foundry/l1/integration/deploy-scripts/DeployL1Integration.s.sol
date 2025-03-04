@@ -6,11 +6,13 @@ pragma solidity ^0.8.24;
 import {Script} from "forge-std/Script.sol";
 import {stdToml} from "forge-std/StdToml.sol";
 
-import {DeployL1ScriptAbstract} from "deploy-scripts/DeployL1Abstract.s.sol";
+import {DeployL1Script} from "deploy-scripts/DeployL1.s.sol";
 import {StateTransitionDeployedAddresses, FacetCut, Action} from "deploy-scripts/Utils.sol";
 
-contract DeployL1IntegrationScript is Script, DeployL1ScriptAbstract {
+contract DeployL1IntegrationScript is Script, DeployL1Script {
     using stdToml for string;
+
+    function test() internal virtual override {}
 
     function getFacetCuts(
         StateTransitionDeployedAddresses memory stateTransition
