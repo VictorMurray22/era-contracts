@@ -2,7 +2,7 @@
 
 pragma solidity 0.8.24;
 
-import {L2Verifier} from "./L2Verifier.sol";
+import {Verifier} from "./Verifier.sol";
 import {IVerifier} from "./chain-interfaces/IVerifier.sol";
 
 /// @author Matter Labs
@@ -11,9 +11,9 @@ import {IVerifier} from "./chain-interfaces/IVerifier.sol";
 /// @dev This contract is used to skip the zkp verification for the testnet environment.
 /// If the proof is not empty, it will verify it using the main verifier contract,
 /// otherwise, it will skip the verification.
-contract L2TestnetVerifier is L2Verifier {
-    constructor() {
-        assert(block.chainid != 1);
+contract TestnetVerifier is Verifier {
+    constructor(uint256 _l1ChainId) {
+        assert(_l1ChainId != 1);
     }
 
     /// @dev Verifies a zk-SNARK proof, skipping the verification if the proof is empty.

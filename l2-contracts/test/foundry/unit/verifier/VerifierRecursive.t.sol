@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
 pragma solidity 0.8.24;
 
-import {L2VerifierTestTest} from "./L2Verifier.t.sol";
-import {L2VerifierRecursiveTest} from "contracts/dev-contracts/test/L2VerifierRecursiveTest.sol";
+import {VerifierTestTest} from "./Verifier.t.sol";
+import {VerifierRecursiveTest} from "contracts/dev-contracts/VerifierRecursiveTest.sol";
 
-contract L2VerifierRecursiveTestTest is L2VerifierTestTest {
+contract VerifierRecursiveTestTest is VerifierTestTest {
     function setUp() public override {
         super.setUp();
 
@@ -13,7 +13,7 @@ contract L2VerifierRecursiveTestTest is L2VerifierTestTest {
         serializedProof.push(16188304989094043810949359833767911976672882599560690320245309499206765021563);
         serializedProof.push(3201093556796962656759050531176732990872300033146738631772984017549903765305);
 
-        verifier = new L2VerifierRecursiveTest();
+        verifier = new VerifierRecursiveTest();
     }
 
     function testMoreThan4WordsRecursiveInput_shouldRevert() public {
