@@ -2,10 +2,10 @@
 
 pragma solidity 0.8.24;
 
-import {L2Verifier} from "../../state-transition/L2Verifier.sol";
+import {L2VerifierPlonk} from "../../state-transition/verifiers/L2VerifierPlonk.sol";
 
 /// @author Matter Labs
-contract L2VerifierRecursiveTest is L2Verifier {
+contract L2PlonkVerifierRecursiveTest is L2VerifierPlonk {
     // add this to be excluded from coverage report
     function test() internal virtual {}
 
